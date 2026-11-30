@@ -1,3 +1,5 @@
+![Publish Status](https://github.com/ether/ep_rss/workflows/Node.js%20Package/badge.svg) ![Backend Tests Status](https://github.com/ether/ep_rss/workflows/Backend%20tests/badge.svg)
+
 # RSS feeds for Etherpad pads
 
 [![npm](https://img.shields.io/npm/v/ep_rss.svg)](https://www.npmjs.com/package/ep_rss)
